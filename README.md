@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello there, I'm StockholmPanther 🎸
 
-<!--
-**StockholmPanther/StockholmPanther** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer who enjoys fishing
 
-Here are some ideas to get you started:
+### A few things about me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building a game prototype
+- 🌱 Learning German and Catalan
+
+### Languages
+
+- Learning German
+
+### Beyond code
+
+- Loves retro computing
+- Usually outside when the weather cooperates
